@@ -1,0 +1,39 @@
+package miprimerproyecto;
+
+public class TiposDeDatosPro{
+
+    public static void main(String[] args) {
+        // Tipo boolean (verdadero o falso)
+        boolean hayToner = true;
+        System.out.println("¿Hay tóner? " + hayToner);
+
+        // Tipo char y String
+        char letra = 'A';
+        String frase = "Hola a todos";
+        System.out.println("Letra: " + letra);
+        System.out.println("Frase: " + frase);
+
+        // Caracteres especiales
+        frase = "Hola\nMundo"; // salto de línea
+        System.out.println(frase);
+
+        // Tipos numéricos enteros
+        byte numeroByte = 16;
+        short numeroShort = 20000;
+        int numeroInt = 1821414;
+        long numeroLong = 18488795648L;
+
+        System.out.println("byte: " + numeroByte);
+        System.out.println("short: " + numeroShort);
+        System.out.println("int: " + numeroInt);
+        System.out.println("long: " + numeroLong);
+
+        // Tipos numéricos decimales
+        float numeroFloat = 12345.678F;
+        double numeroDouble = 123456789.123456;
+
+        System.out.println("float: " + numeroFloat);
+        System.out.println("double: " + numeroDouble);
+    }
+}
+º
